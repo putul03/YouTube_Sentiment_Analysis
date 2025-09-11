@@ -1,6 +1,6 @@
 # End-to-End YouTube Sentiment Analysis  
 
-An end-to-end **MLOps pipeline** that performs **real-time sentiment analysis** on YouTube comments using **Machine Learning, DVC, Docker, AWS, and GitHub Actions**. The project integrates **data engineering, model training, CI/CD, and cloud deployment** to deliver a scalable solution for text sentiment classification.  
+An end-to-end **pipeline** that performs **real-time sentiment analysis** on YouTube comments using **Machine Learning, DVC, Docker, AWS, and GitHub Actions**. The project integrates **data engineering, model training, CI/CD, and cloud deployment** to deliver a scalable solution for text sentiment classification.  
 
 ---
 
@@ -50,7 +50,7 @@ Key features:
 
 ---
 
-## ⚙️ Installation  
+## Installation  
 
 ```bash
 # Create and activate conda environment
@@ -63,7 +63,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📊 Data & DVC Workflow
+## Data & DVC Workflow
 
 ```bash
 # Initialize DVC
